@@ -8,7 +8,7 @@
 ![Salla](https://img.shields.io/badge/Salla-Twilight%20React-7c3aed)
 ![RTL](https://img.shields.io/badge/RTL-Arabic%20first-0ea5e9)
 
-**[شاهد العرض الحي](https://amenalseady11.github.io/salla-theme-moda/)**
+**[شاهد العرض الحي](https://amenalseady11.github.io/salla-theme-moda/docs/)**
 
 <!-- SCREENSHOTS -->
 
@@ -18,11 +18,11 @@
 
 | الصفحة | الرابط |
 |---|---|
-| الرئيسية | [index.html](https://amenalseady11.github.io/salla-theme-moda/) |
-| صفحة القسم مع التصفية | [category.html](https://amenalseady11.github.io/salla-theme-moda/category.html) |
-| صفحة المنتج | [product.html](https://amenalseady11.github.io/salla-theme-moda/product.html?id=p1) |
-| السلة وملخص الطلب | [cart.html](https://amenalseady11.github.io/salla-theme-moda/cart.html) |
-| الثيمات الخمسة | [themes.html](https://amenalseady11.github.io/salla-theme-moda/themes.html) |
+| الرئيسية | [index.html](https://amenalseady11.github.io/salla-theme-moda/docs/) |
+| صفحة القسم مع التصفية | [category.html](https://amenalseady11.github.io/salla-theme-moda/docs/category.html) |
+| صفحة المنتج | [product.html](https://amenalseady11.github.io/salla-theme-moda/docs/product.html?id=p1) |
+| السلة وملخص الطلب | [cart.html](https://amenalseady11.github.io/salla-theme-moda/docs/cart.html) |
+| الثيمات الخمسة | [themes.html](https://amenalseady11.github.io/salla-theme-moda/docs/themes.html) |
 
 ## ليش هذا الثيم؟
 
@@ -83,9 +83,9 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 
 An editorial Salla theme for fashion and abaya stores.
 
-**[Live demo](https://amenalseady11.github.io/salla-theme-moda/)** — a static GitHub Pages preview with placeholder products and prices. It shows the look and the shopping flow (search, filters, quick view, wishlist, cart). The real theme runs inside Salla with your store's data.
+**[Live demo](https://amenalseady11.github.io/salla-theme-moda/docs/)** — a static GitHub Pages preview with placeholder products and prices. It shows the look and the shopping flow (search, filters, quick view, wishlist, cart). The real theme runs inside Salla with your store's data.
 
-Preview pages: [home](https://amenalseady11.github.io/salla-theme-moda/) · [category](https://amenalseady11.github.io/salla-theme-moda/category.html) · [product](https://amenalseady11.github.io/salla-theme-moda/product.html?id=p1) · [cart](https://amenalseady11.github.io/salla-theme-moda/cart.html) · [all five themes](https://amenalseady11.github.io/salla-theme-moda/themes.html)
+Preview pages: [home](https://amenalseady11.github.io/salla-theme-moda/docs/) · [category](https://amenalseady11.github.io/salla-theme-moda/docs/category.html) · [product](https://amenalseady11.github.io/salla-theme-moda/docs/product.html?id=p1) · [cart](https://amenalseady11.github.io/salla-theme-moda/docs/cart.html) · [all five themes](https://amenalseady11.github.io/salla-theme-moda/docs/themes.html)
 
 ## Highlights
 
