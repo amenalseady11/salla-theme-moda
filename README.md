@@ -14,6 +14,16 @@
 
 > العرض الحي صفحة ثابتة على GitHub Pages بمنتجات وأسعار وهمية، تعرض شكل الثيم وتجربة التصفح (البحث، التصفية، العرض السريع، المفضلة، السلة). الثيم الحقيقي يعمل داخل سلة ببيانات متجرك.
 
+### صفحات المعاينة
+
+| الصفحة | الرابط |
+|---|---|
+| الرئيسية | [index.html](https://amenalseady11.github.io/salla-theme-moda/) |
+| صفحة القسم مع التصفية | [category.html](https://amenalseady11.github.io/salla-theme-moda/category.html) |
+| صفحة المنتج | [product.html](https://amenalseady11.github.io/salla-theme-moda/product.html?id=p1) |
+| السلة وملخص الطلب | [cart.html](https://amenalseady11.github.io/salla-theme-moda/cart.html) |
+| الثيمات الخمسة | [themes.html](https://amenalseady11.github.io/salla-theme-moda/themes.html) |
+
 ## ليش هذا الثيم؟
 
 - **مصمم لمتاجر الأزياء والعبايات**: أبيض وأسود بأسلوب المجلات، زوايا حادة تمامًا، صور كبيرة، وتكبير ناعم لصورة المنتج عند المرور.
@@ -74,6 +84,8 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 An editorial Salla theme for fashion and abaya stores.
 
 **[Live demo](https://amenalseady11.github.io/salla-theme-moda/)** — a static GitHub Pages preview with placeholder products and prices. It shows the look and the shopping flow (search, filters, quick view, wishlist, cart). The real theme runs inside Salla with your store's data.
+
+Preview pages: [home](https://amenalseady11.github.io/salla-theme-moda/) · [category](https://amenalseady11.github.io/salla-theme-moda/category.html) · [product](https://amenalseady11.github.io/salla-theme-moda/product.html?id=p1) · [cart](https://amenalseady11.github.io/salla-theme-moda/cart.html) · [all five themes](https://amenalseady11.github.io/salla-theme-moda/themes.html)
 
 ## Highlights
 
