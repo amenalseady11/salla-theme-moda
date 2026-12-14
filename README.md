@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# مودا | Moda
+# فيلورا | Velora
 
 ثيم بأسلوب المجلات لمتاجر الأزياء والعبايات على منصة سلة.
 
@@ -79,7 +79,7 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 
 ---
 
-# Moda (مودا)
+# Velora (فيلورا)
 
 An editorial Salla theme for fashion and abaya stores.
 

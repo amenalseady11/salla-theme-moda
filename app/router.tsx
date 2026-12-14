@@ -82,7 +82,7 @@ registerHomeComponents({
   'slider-products-with-header': SliderProductsWithHeader,
   'enhanced-square-banners': EnhancedSquareBanners,
   blog: Blog,
-  // The Moda theme's own block (twilight.json `home.moda-hero`).
+  // The Velora theme's own block (twilight.json `home.moda-hero`).
   'moda-hero': ModaHero,
 });
 

@@ -4,7 +4,7 @@ import { getCdnImageSrcSet, getCdnImageUrl } from '@salla.sa/twilight-theme-engi
 import { blockLinkUrl } from '../../lib/blockLink';
 
 /**
- * Season cover (غلاف الموسم): the Moda theme's own home block, declared in
+ * Season cover (غلاف الموسم): the Velora theme's own home block, declared in
  * twilight.json as `home.moda-hero` and registered in app/router.tsx.
  * Styling: app/styles/06-theme/_moda.scss.
  */
