@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مودا | ثيم سلة لمتاجر الأزياء والعبايات (عرض تجريبي)</title>
+<meta name="description" content="ثيم بأسلوب المجلات لمتاجر الأزياء والعبايات على منصة سلة. عرض تجريبي بمنتجات وهمية.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="مودا | ثيم سلة لمتاجر الأزياء والعبايات (عرض تجريبي)">
+<meta property="og:description" content="ثيم بأسلوب المجلات لمتاجر الأزياء والعبايات على منصة سلة">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=Reem+Kufi:wght@400;700&display=swap">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body class="theme-moda">
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="demo-note">عرض تجريبي لثيم «مودا» لمنصة سلة. المنتجات والأسعار للعرض فقط. <a href="https://github.com/amenalseady11/salla-theme-moda" style="text-decoration:underline">الكود على GitHub</a></div>
+<div class="announce">التوصيل مجاني للطلبات فوق 400 ر.س • استبدال خلال 14 يوم</div>
+<header class="header">
+  <div class="container header__row">
+    <button class="icon-btn burger" type="button" data-open="menu" aria-label="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="logo" href="#">مودا <small>MODA</small></a>
+    <nav class="nav" aria-label="الأقسام"><a href="#products" data-filter="all" aria-current="true">الكل</a><a href="#products" data-filter="abaya">عبايات</a><a href="#products" data-filter="dress">فساتين</a><a href="#products" data-filter="sets">أطقم</a><a href="#products" data-filter="acc">إكسسوارات</a></nav>
+    <div class="actions">
+      <button class="icon-btn" id="search-toggle" type="button" aria-label="بحث" aria-expanded="false" aria-controls="searchbar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="icon-btn" type="button" aria-label="المفضلة" data-toast="المفضلة محفوظة في متصفحك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="count" data-wish-count data-n="0">0</span></button>
+      <button class="icon-btn" type="button" aria-label="السلة" data-open="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7h12l1 14H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="count" data-cart-count data-n="0">0</span></button>
+    </div>
+  </div>
+  <div class="searchbar" id="searchbar" hidden><div class="container"><label class="sr-only" for="search">ابحث في المنتجات</label><input id="search" type="search" placeholder="ابحث عن منتج..." autocomplete="off"></div></div>
+</header>
+
+<main id="main">
+<section class="hero hero--moda"><div class="hero__frame"><img src="assets/hero.svg" alt="" width="900" height="700">
+  <div class="container hero__caption"><span class="hero__badge">جديد</span><p class="hero__eyebrow">تشكيلة 2026</p><h1 class="hero__title">أناقة هادئة لكل يوم</h1><p class="hero__desc">عبايات وقطع يومية بخامات مريحة وقصّات مدروسة.</p><a class="btn" href="#products">اكتشفي التشكيلة</a></div></div>
+  <nav class="container hero__links" aria-label="الأقسام"><a href="#products" data-filter="abaya">عبايات</a><a href="#products" data-filter="dress">فساتين</a><a href="#products" data-filter="sets">أطقم</a><a href="#products" data-filter="acc">إكسسوارات</a></nav></section>
+
+<section class="cats-section"><div class="container">
+  <div class="section-head"><h2>تسوق حسب القسم</h2></div>
+  <div class="cats"><a class="cat" href="#products" data-filter="abaya">عبايات</a><a class="cat" href="#products" data-filter="dress">فساتين</a><a class="cat" href="#products" data-filter="sets">أطقم</a><a class="cat" href="#products" data-filter="acc">إكسسوارات</a></div>
+</div></section>
+
+<section id="products"><div class="container">
+  <div class="section-head"><div><h2>منتجات مختارة</h2><p id="result-count"></p></div></div>
+  <div class="toolbar"><div class="tabs" role="group" aria-label="تصفية حسب القسم"><button class="tab" type="button" data-filter="all" aria-pressed="true">الكل</button><button class="tab" type="button" data-filter="abaya" aria-pressed="false">عبايات</button><button class="tab" type="button" data-filter="dress" aria-pressed="false">فساتين</button><button class="tab" type="button" data-filter="sets" aria-pressed="false">أطقم</button><button class="tab" type="button" data-filter="acc" aria-pressed="false">إكسسوارات</button></div>
+    <label><span class="sr-only">ترتيب المنتجات</span><select class="sort" id="sort"><option value="featured">الأكثر طلبًا</option><option value="low">السعر: من الأقل</option><option value="high">السعر: من الأعلى</option></select></label></div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</div></section>
+
+<section><div class="container"><div class="promo">
+  <div><h2>تشكيلة رمضان وصلت</h2><p>قطع خفيفة وألوان هادئة تناسب العزايم والجمعات.</p><a class="btn" href="#" data-toast="هذا عرض تجريبي، الزر يفتح صفحة العرض في المتجر الحقيقي">تسوقي التشكيلة</a></div>
+  <div class="promo__art"><img src="assets/products/p5.svg" alt="" width="400" height="400" loading="lazy"></div>
+</div></div></section>
+
+<section><div class="container"><div class="features"><div class="feature"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></span><div><strong>توصيل سريع</strong><span>لكل مدن المملكة</span></div></div><div class="feature"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg></span><div><strong>استبدال مجاني</strong><span>خلال 14 يوم</span></div></div><div class="feature"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="1"/><path d="M6 7v4M10 7v3M14 7v4M18 7v3"/></svg></span><div><strong>دليل مقاسات</strong><span>لكل قطعة</span></div></div><div class="feature"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><div><strong>قسّطيها</strong><span>على 4 دفعات</span></div></div></div></div></section>
+
+<section><div class="container">
+  <div class="section-head"><h2>آراء عملائنا</h2></div>
+  <div class="reviews"><figure class="review" style="margin:0"><div class="stars" aria-label="5 من 5">★★★★★</div><blockquote style="margin:0"><p>القماش أحلى من الصور والمقاس مضبوط.</p></blockquote><figcaption><cite>ريم</cite></figcaption></figure><figure class="review" style="margin:0"><div class="stars" aria-label="5 من 5">★★★★★</div><blockquote style="margin:0"><p>العباية خفيفة ومريحة، طلبت لوني ثاني.</p></blockquote><figcaption><cite>هيا</cite></figcaption></figure><figure class="review" style="margin:0"><div class="stars" aria-label="5 من 5">★★★★★</div><blockquote style="margin:0"><p>الاستبدال كان سهل جدًا.</p></blockquote><figcaption><cite>لمى</cite></figcaption></figure></div>
+</div></section>
+</main>
+
+<footer class="footer"><div class="container">
+  <div class="footer__grid">
+    <div><a class="logo" href="#">مودا</a><p style="color:var(--muted);margin-top:10px;max-width:420px">ثيم بأسلوب المجلات لمتاجر الأزياء والعبايات على منصة سلة. هذه الصفحة عرض للتصميم فقط، والثيم الحقيقي يعمل داخل سلة ببيانات متجرك.</p>
+      <div class="pay" aria-label="طرق الدفع"><span>مدى</span><span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>STC Pay</span></div></div>
+    <div><h3>الأقسام</h3><ul><li><a href="#products" data-filter="abaya">عبايات</a></li><li><a href="#products" data-filter="dress">فساتين</a></li><li><a href="#products" data-filter="sets">أطقم</a></li><li><a href="#products" data-filter="acc">إكسسوارات</a></li></ul></div>
+    <div><h3>عن الثيم</h3><ul><li><a href="https://github.com/amenalseady11/salla-theme-moda">الكود المصدري</a></li><li><a href="https://github.com/amenalseady11/salla-theme-moda#readme">طريقة التركيب على سلة</a></li><li><a href="https://github.com/amenalseady11/salla-theme-moda/blob/main/LICENSE">رخصة MIT</a></li></ul></div>
+  </div>
+  <div class="footer__bottom"><span>© <span id="year">2026</span> ثيم مودا لمنصة سلة</span><span>الأسعار شاملة ضريبة القيمة المضافة</span></div>
+</div></footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer drawer--menu" id="menu" aria-label="القائمة">
+  <div class="drawer__head"><h2>القائمة</h2><button class="icon-btn" type="button" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="drawer__body menu-links"><a href="#products" data-filter="all" aria-current="true">الكل</a><a href="#products" data-filter="abaya">عبايات</a><a href="#products" data-filter="dress">فساتين</a><a href="#products" data-filter="sets">أطقم</a><a href="#products" data-filter="acc">إكسسوارات</a></div>
+</aside>
+
+<aside class="drawer drawer--cart" id="cart" aria-label="سلة التسوق">
+  <div class="drawer__head"><h2>سلة التسوق</h2><button class="icon-btn" type="button" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="drawer__body" id="cart-items"></div>
+  <div class="drawer__foot"><div class="totals"><span>الإجمالي</span><span id="cart-total">0 ر.س</span></div>
+    <p class="vat">الأسعار شاملة ضريبة القيمة المضافة 15٪</p><button class="btn btn--block" id="checkout" type="button">إتمام الطلب</button></div>
+</aside>
+
+<div class="modal" id="quickview" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+  <div class="modal__box">
+    <button class="icon-btn modal__close" type="button" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <img id="qv-img" src="assets/products/p1.svg" alt="" width="400" height="400">
+    <div class="modal__body"><span class="card__cat" id="qv-cat"></span><h2 id="qv-title"></h2><p id="qv-desc" style="color:var(--muted)"></p>
+      <div class="price" id="qv-price"></div>
+      <div class="qty" style="align-self:start"><button type="button" id="qv-plus" aria-label="زيادة الكمية">+</button><span id="qv-qty" aria-live="polite">1</span><button type="button" id="qv-minus" aria-label="إنقاص الكمية">−</button></div>
+      <button class="btn" type="button" id="qv-add">أضف للسلة</button>
+      <p class="vat">شحن خلال 1 إلى 3 أيام عمل • استرجاع خلال 7 أيام</p></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="store-data">{"slug": "moda", "cats": [["abaya", "عبايات"], ["dress", "فساتين"], ["sets", "أطقم"], ["acc", "إكسسوارات"]], "products": [{"id": "p1", "cat": "abaya", "name": "عباية كريب بقصة واسعة", "desc": "كريب ياباني، أكمام واسعة", "price": 420, "old": null, "badge": "جديد", "img": "assets/products/p1.svg"}, {"id": "p2", "cat": "dress", "name": "فستان كتان طويل", "desc": "كتان طبيعي، لون رملي", "price": 360, "old": 450, "badge": "خصم", "img": "assets/products/p2.svg"}, {"id": "p3", "cat": "sets", "name": "طقم قميص وبنطلون", "desc": "قطن مصري، مقاسات S إلى XL", "price": 390, "old": null, "badge": null, "img": "assets/products/p3.svg"}, {"id": "p4", "cat": "acc", "name": "حقيبة جلد صغيرة", "desc": "جلد طبيعي، حزام قابل للتعديل", "price": 290, "old": null, "badge": null, "img": "assets/products/p4.svg"}, {"id": "p5", "cat": "abaya", "name": "عباية مطرزة للمناسبات", "desc": "تطريز يدوي على الأكمام", "price": 690, "old": 790, "badge": "حصري", "img": "assets/products/p5.svg"}, {"id": "p6", "cat": "dress", "name": "فستان ساتان سهرة", "desc": "ساتان ناعم، لون زيتي", "price": 520, "old": null, "badge": null, "img": "assets/products/p6.svg"}, {"id": "p7", "cat": "acc", "name": "طرحة شيفون", "desc": "شيفون خفيف، 12 لون", "price": 95, "old": null, "badge": null, "img": "assets/products/p7.svg"}, {"id": "p8", "cat": "sets", "name": "طقم رياضي مريح", "desc": "قماش مرن، يصلح للمشي", "price": 310, "old": 350, "badge": "خصم", "img": "assets/products/p8.svg"}]}</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+/*
+ * Moda (مودا) — what this theme changes on top of Raed's styles.
+ * Imported last from app/styles/app.scss, so equal selectors here win.
+ * Colours come from the tokens in 01-settings/global.scss (they follow the
+ * merchant's colour scheme and dark mode); the store colour is `primary`.
+ */
+
+:root {
+  --theme-accent: #111111;
+}
+
+/* The theme's button: home blocks of this theme use it for their call to action. */
+.theme-btn {
+  @apply inline-flex items-center justify-center gap-2 bg-primary px-7 py-3 text-sm font-bold text-primary-reverse transition-opacity hover:opacity-90;
+  border-radius: var(--s-radius);
+}
+
+/* Sharp corners (tailwind.config.cjs), quiet lines and big imagery. */
+.s-block__title h2 {
+  @apply text-xl font-bold tracking-wide;
+}
+
+.s-product-card-entry {
+  @apply shadow-none;
+  background: transparent;
+}
+
+.s-product-card-image {
+  @apply overflow-hidden;
+
+  img {
+    transition: transform 0.6s ease;
+  }
+}
+
+.s-product-card-entry:hover .s-product-card-image img {
+  transform: scale(1.04);
+}
+
+.site-header__bar {
+  border-bottom: 1px solid rgb(var(--theme-line));
+}
+
+/* The season cover (home.moda-hero). */
+.moda-hero__frame {
+  @apply relative flex min-h-[460px] items-end overflow-hidden lg:min-h-[620px];
+  background: rgb(var(--theme-surface-alt));
+}
+
+.moda-hero__image {
+  @apply absolute inset-0 h-full w-full object-cover;
+}
+
+.moda-hero__frame::after {
+  content: '';
+  @apply pointer-events-none absolute inset-0;
+  background: linear-gradient(to top, rgb(0 0 0 / 0.55), transparent 60%);
+}
+
+.moda-hero__caption {
+  @apply relative z-1 py-10 text-white lg:py-14;
+}
+
+.moda-hero__badge {
+  @apply mb-4 inline-block border border-white px-3 py-1 text-xs font-bold;
+}
+
+.moda-hero__eyebrow {
+  @apply mb-2 text-sm tracking-widest opacity-90;
+}
+
+.moda-hero__title {
+  @apply mb-3 max-w-2xl text-4xl font-bold leading-tight lg:text-6xl;
+}
+
+.moda-hero__desc {
+  @apply mb-6 max-w-lg text-base leading-7 opacity-90;
+}
+
+.moda-hero .theme-btn {
+  @apply bg-white text-black;
+}
+
+.moda-hero__links {
+  @apply grid grid-cols-2 border-b md:grid-cols-4;
+  border-color: rgb(var(--theme-line));
+}
+
+.moda-hero__link {
+  @apply py-5 text-center text-sm font-bold text-main transition-colors;
+
+  & + & {
+    border-inline-start: 1px solid rgb(var(--theme-line));
+  }
+
+  &:hover {
+    @apply text-primary;
+  }
+}
